@@ -1,0 +1,1 @@
+A few programs I wrote for my Computer Organization class which traces computer processing from simple AND/OR gates to assembly languages.
